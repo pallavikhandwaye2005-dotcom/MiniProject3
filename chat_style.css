@@ -1,0 +1,55 @@
+.chat-container {
+    width: 90%;
+    max-width: 600px;
+    margin: 30px auto;
+    background-color: #f8f8f8;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    font-family: Arial, sans-serif;
+}
+
+.chat-box {
+    height: 400px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    padding: 10px;
+    background-color: #ffffff;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.customer-msg {
+    text-align: left;
+    background-color: #e0f7fa;
+    padding: 8px;
+    margin: 5px 0;
+    border-radius: 8px;
+}
+
+.admin-msg {
+    text-align: right;
+    background-color: #ffe0b2;
+    padding: 8px;
+    margin: 5px 0;
+    border-radius: 8px;
+}
+
+form textarea {
+    width: 80%;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    resize: none;
+    height: 50px;
+}
+
+form button {
+    width: 18%;
+    background-color: #f4a261;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}

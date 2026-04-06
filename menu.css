@@ -1,0 +1,135 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Whole page background */
+body {
+  font-family: "Poppins", sans-serif;
+  background: #fff5f0; /* light peach */
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Brand Section */
+.brand-box {
+  background: linear-gradient(135deg, #ff4757, #dda64d);
+  color: rgb(232, 228, 226);
+  padding: 60px 20px;
+  text-align: center;
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.brand-name {
+  font-size: 70px;
+  font-weight: bold;
+  color: white;
+  animation: bounceIn 1.5s ease;
+}
+
+@keyframes bounceIn {
+  0%   { transform: scale(0.5); opacity: 0; }
+  60%  { transform: scale(1.2); opacity: 1; }
+  80%  { transform: scale(0.9); }
+  100% { transform: scale(1); }
+}
+
+
+
+
+/* Menu Grid */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+  padding: 40px;
+}
+
+/* Menu Item Card */
+.item {
+  background: #fff;
+  border-radius: 16px;
+  padding: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.item img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.item h3 {
+  margin: 15px 0 5px;
+  font-size: 22px;
+  color: #ff4757;
+}
+
+.item p {
+  margin-bottom: 10px;
+}
+
+/* Quantity + Add to Cart */
+.item label {
+  font-size: 14px;
+  display: block;
+  margin: 8px 0 4px;
+}
+
+.item input[type="number"] {
+  width: 60px;
+  padding: 5px;
+  text-align: center;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Order Now Button */
+.order-btn {
+  display: block;
+  margin: 40px auto;
+  padding: 20px 60px;
+  font-size: 28px;
+  font-weight: bold;
+  background: linear-gradient(135deg, #ff6b81, #ff4757);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+.order-btn:hover {
+  background: linear-gradient(135deg, #e84118, #ff4757);
+  transform: scale(1.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .brand-name {
+    font-size: 50px;
+  }
+  .order-btn {
+    font-size: 22px;
+    padding: 15px 40px;
+  }
+}
+.description {
+  font-size: 14px;
+  color: #555;
+  margin: 5px 0 10px;
+}
+

@@ -1,0 +1,116 @@
+/* admin_style.css */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #ff4500;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+header a.logout-btn {
+    background: white;
+    color: #ff4500;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+header a.logout-btn:hover {
+    background: #ffe6d6;
+}
+
+.container {
+    padding: 20px;
+}
+
+nav.tabs {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+nav.tabs button {
+    background: #ff4500;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin: 0 5px;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+nav.tabs button.active {
+    background: #e13d00;
+}
+
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 0 10px #ccc;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #ccc;
+}
+
+th {
+    background: #ff4500;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+button.action-btn {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    margin: 2px;
+}
+
+button.edit-btn { background: #28a745; }
+button.delete-btn { background: #dc3545; }
+button.update-btn { background: #007bff; }
+
+button.edit-btn:hover { background: #218838; }
+button.delete-btn:hover { background: #c82333; }
+button.update-btn:hover { background: #0069d9; }
+
+form.inline-form input, form.inline-form select {
+    padding: 5px;
+    margin: 2px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+.good-rating {
+    color: green;
+    font-weight: bold;
+}
+
+.bad-rating {
+    color: red;
+    font-weight: bold;
+}
